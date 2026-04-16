@@ -1,0 +1,10 @@
+*.bam*
+multiqc_data
+*.bam
+*.fastq
+*.fastq.gz
+*.sam
+*.bwt*
+*.ht2*
+*_fastqc.html
+*_fastqc.zip
